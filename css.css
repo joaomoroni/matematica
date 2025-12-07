@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-style: italic;
+    font-style: oblique;
+    text-align: center;
+    font-weight: bold; /* deixa o texto em negrito */
+}
+
+
+body {
+    text-align: center;
+    background-image: url("matematica img.JPG");
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+div {
+    font-weight: bold;
+
+}
+
+
+p {
+    font-weight: bold;
+}
